@@ -1,0 +1,105 @@
+
+
+## 🔹 LIST – Logical Questions
+
+
+1. Reverse a list without using `reverse()` or slicing
+2. Find the second largest element in a list
+3. Count how many times each element appears in a list
+4. Check if a list is sorted or not
+5. Rotate a list by `k` positions
+
+
+6. Remove all duplicate elements while maintaining order
+7. Separate even and odd numbers into two lists
+8. Remove all elements that appear more than once
+9. Find elements present in list A but not in list B
+10. Find common elements between two lists
+
+
+
+11. Find the maximum sum subarray
+12. Find all sublists whose sum is zero
+13. Find the longest increasing contiguous sublist
+14. Count sublists with sum equal to `k`
+15. Find the smallest sublist containing all unique elements
+
+
+16. Rearrange list so positive and negative numbers alternate
+17. Find missing numbers from `1 to n`
+18. Find the first non-repeating element
+19. Sort a list of 0s, 1s, and 2s without sort()
+20. Find all triplets whose sum is zero
+
+---
+
+## 🔹 TUPLE – Logical Questions
+
+
+21. Convert a tuple to a list and back without data loss
+22. Count occurrences of an element in a tuple
+23. Find the index of an element without using index()
+24. Check if all elements in a tuple are unique
+
+25. Remove an element from a tuple
+26. Reverse a tuple
+27. Flatten a tuple of tuples
+28. Convert `(a, b, c)` → `((a, b), c)`
+29. Swap values inside a tuple
+
+
+30. Find the tuple with maximum sum in a list of tuples
+31. Sort a list of tuples by second element
+32. Group tuples by first element
+33. Remove duplicate tuples from a list
+34. Merge two tuples alternately
+
+---
+
+## 🔹 DICTIONARY – Logical Questions
+
+
+35. Count frequency of characters in a string using dict
+36. Merge two dictionaries
+37. Find key with maximum value
+38. Check if two dictionaries are identical
+39. Remove keys with value `None`
+
+
+40. Sort dictionary by value
+41. Invert keys and values
+42. Group elements by frequency
+43. Find common keys between two dictionaries
+44. Convert list to dict with index as value
+
+---
+
+### 🟠 Pattern 3: Nested Dictionaries
+
+45. Flatten a nested dictionary
+46. Access a value from deeply nested dict safely
+47. Sum values of nested dictionaries
+48. Convert nested dict to list of tuples
+
+---
+
+### 🔴 Pattern 4: Advanced Thinking
+
+49. Find top `k` frequent elements using dict
+50. Implement an LRU cache using dict
+51. Build a word-count system ignoring case and punctuation
+52. Detect duplicate values in a dictionary
+53. Convert dict to JSON-like structured output
+
+---
+
+## 🔹 MIXED DATA STRUCTURES (Real Interview Logic)
+
+54. Find common elements between list, tuple, and set
+55. Convert list of dicts → dict of lists
+56. Sort list of dicts by multiple keys
+57. Find duplicates in list of dicts
+58. Group list of tuples into a dictionary
+59. Flatten list containing lists and tuples
+60. Build frequency map from nested structures
+
